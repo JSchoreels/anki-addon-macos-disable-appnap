@@ -1,0 +1,11 @@
+{
+    "name": "Disable App Nap on macOS",
+    "package": "macos_disable_appnap",
+    "ankiweb_id": "",
+    "author": "",
+    "version": "1.0.0",
+    "homepage": "",
+    "conflicts": [],
+    "min_point_version": 0,
+    "max_point_version": 0
+}
